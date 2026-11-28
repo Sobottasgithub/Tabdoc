@@ -12,7 +12,8 @@ If you require similar types, you may use these.
 
 ```cpp
 struct Ls {
-  std::string directory;
+  int requestId = 0;
+  std::string directory = "";
 };
 ```
 
@@ -20,7 +21,8 @@ struct Ls {
 
 ```cpp
 struct LsSolution {
-  std::vector<std::string> content;
+  int requestId = 0;
+  std::vector<std::string> content = {};
 };
 ```
 
