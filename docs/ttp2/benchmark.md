@@ -48,7 +48,6 @@ xychart-beta
     bar [21451.5, 36012, 45924.4, 56063.1, 58116, 54827.9, 27050.1]
 ```
 
-
 ## UDP
 
 Each benchmark lasted 60 seconds.
