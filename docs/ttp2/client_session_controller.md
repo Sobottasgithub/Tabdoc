@@ -15,7 +15,7 @@ Include the `client_session_controller.h` in your project first.
 #include <client_session_controller.h>
 ```
 
-This provides you with a fast TCP client network controller, allowing you to send packets via TCP in a simple and reliable.
+This provides you with a fast TCP client network controller, allowing you to send packets via TCP in a simple and reliable way.
 
 ## Create TCP networking session
 
