@@ -33,9 +33,19 @@ const projects = [
     repo: 'https://github.com/Sobottasgithub/TUD',
   },
   {
+    name: 'Tabcrypt',
+    summary: 'Tablo encryption',
+    repo: 'https://github.com/Sobottasgithub/Tabcrypt',
+  },
+  {
     name: 'Tablog',
     summary: 'Tablo logging',
     repo: 'https://github.com/Sobottasgithub/Tablog',
+  },
+  {
+    name: 'Tabdoc',
+    summary: 'Tablo documentation',
+    repo: 'https://github.com/Sobottasgithub/Tabdoc',
   },
 ];
 
